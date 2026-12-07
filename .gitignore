@@ -1,0 +1,38 @@
+# System
+Thumbs.db
+*.lnk
+.claude/
+
+# Secrets and private data: never publish
+*.key
+*.pem
+*.crt
+*.env
+secrets.h
+*.accdb
+*.db
+
+# Altium project, manufacturing files and BOM: not published
+*.PrjPcb
+*.PrjPcbStructure
+*.SchDoc
+*.PcbDoc
+*.PcbLib
+*.SchLib
+*.OutJob
+*.BomDoc
+*.SchDocPreview
+History/
+Project Logs*/
+Project Outputs*/
+*.GBL
+*.GBO
+*.GBP
+*.GBS
+*.GTL
+*.GTO
+*.GTP
+*.GTS
+*.GM*
+*.apr
+*.xlsx
