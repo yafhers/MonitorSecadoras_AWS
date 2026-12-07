@@ -2,11 +2,7 @@
 
 <img src="docs/banner.svg?v=1" alt="MonitorSecadoras - Dryer temperature monitoring on AWS IoT" width="100%">
 
-![MCU](https://img.shields.io/badge/ESP32--S3-1a9e52?style=for-the-badge)
-![Cloud](https://img.shields.io/badge/AWS_IoT-15803d?style=for-the-badge)
-![Protocol](https://img.shields.io/badge/MQTT_+_TLS-166534?style=for-the-badge)
-![Firmware](https://img.shields.io/badge/Arduino-14532d?style=for-the-badge)
-![Altium](https://img.shields.io/badge/Altium_Designer-0f3d22?style=for-the-badge)
+<img src="docs/assets/badges.svg?v=1" alt="ESP32-S3, AWS IoT, MQTT + TLS, Arduino, Altium Designer">
 
 </div>
 
